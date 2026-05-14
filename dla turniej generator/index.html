@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>System Turniejowy PRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏆 Tournament Manager</h1>
+        <div class="mode-selector">
+            <button id="btn-single" onclick="setMode('single')">Do 1 przegranej</button>
+            <button id="btn-double" onclick="setMode('double')">Do 2 przegranych</button>
+        </div>
+    </header>
+
+    <div id="podium-container" class="podium-area"></div>
+
+    <div class="controls">
+        <button class="reset-btn" onclick="resetTournament()">Zresetuj Turniej</button>
+    </div>
+
+    <div id="bracket-explorer">
+        <!-- Tutaj JS wygeneruje odpowiednie drabinki -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

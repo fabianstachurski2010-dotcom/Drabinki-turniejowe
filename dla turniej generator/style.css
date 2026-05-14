@@ -1,0 +1,136 @@
+:root {
+    --bg: #0f0f0f;
+    --card: #1e1e1e;
+    --win: #27ae60;
+    --lose: #c0392b;
+    --accent: #3498db;
+    --gold: #f1c40f;
+    --silver: #bdc3c7;
+    --bronze: #cd7f32;
+    --text: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mode-selector {
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+}
+
+.mode-selector button {
+    background: #333;
+    border: 2px solid transparent;
+    padding: 12px 24px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.mode-selector button.active {
+    border-color: var(--accent);
+    background: var(--accent);
+}
+
+.bracket-explorer {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 40px;
+}
+
+.bracket-row {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    overflow-x: auto;
+    padding: 20px;
+}
+
+.round {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.match {
+    background: var(--card);
+    border: 1px solid #444;
+    border-radius: 6px;
+    width: 170px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.player {
+    padding: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+    border-bottom: 1px solid #333;
+}
+
+.player:last-child { border-bottom: none; }
+.player:hover { background: #333; }
+.player.winner { color: var(--win); font-weight: bold; }
+.player.loser { color: var(--lose); text-decoration: line-through; opacity: 0.5; }
+
+/* PODIUM */
+.podium-area {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 15px;
+    height: 160px;
+    margin: 20px 0;
+}
+
+.place {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100px;
+}
+
+.bar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000;
+    font-weight: bold;
+    border-radius: 5px 5px 0 0;
+}
+
+.p1 .bar { height: 80px; background: var(--gold); }
+.p2 .bar { height: 60px; background: var(--silver); }
+.p3 .bar { height: 40px; background: var(--bronze); }
+
+.reset-btn {
+    background: transparent;
+    color: #888;
+    border: 1px solid #444;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.reset-btn:hover { color: white; border-color: white; }
